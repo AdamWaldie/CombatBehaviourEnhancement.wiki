@@ -5,8 +5,8 @@
 
 **Using WAIT**
 
-- [WAIT Cortex](Smart-AI-Pass)
-- [Waldo's AI Tuning](Waldos-AI-Tweak)
+- [WAIT Cortex operations](Smart-AI-Pass)
+- [WAIT skill and lethality tuning](Waldos-AI-Tweak)
 - [Settings reference](SETTINGS-REFERENCE)
 
 **Architecture and operations**
