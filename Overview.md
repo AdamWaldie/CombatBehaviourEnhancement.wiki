@@ -65,6 +65,7 @@ and [the standalone boundary](EXTRACTION-BOUNDARY).
 
 See [modding and operations](MODDING-AND-OPERATIONS) for packaged local audits,
 signed release promotion and the execution-method assessment.
+See [matched performance validation](PERFORMANCE-VALIDATION) for native/WAIT patrol pairs and their acceptance limits.
 
 See [contribution and documentation requirements](https://github.com/AdamWaldie/WaldosAITweaks/blob/main/CONTRIBUTING.md) and [all CBA settings](SETTINGS-REFERENCE).
 
@@ -85,3 +86,5 @@ places enable switches before tuning. Existing saved option keys and defaults ar
 Vehicles covers general combat and passenger decisions. Convoys covers explicitly registered
 columns, their spacing, driving assistance and halt/unload rules. Convoy driving assistance does
 not enable a standalone general driving controller. See the [settings reference](SETTINGS-REFERENCE).
+
+Current implementation, physical acceptance and progression blockers are recorded in [the completion status](COMPLETION-STATUS).
