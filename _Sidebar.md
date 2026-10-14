@@ -28,6 +28,6 @@
 **More guides**
 
 - [Audit error ledger](AUDIT-ERROR-LEDGER)
-- [WAIT completion status](COMPLETION-STATUS)
+- [Current delivery status](COMPLETION-STATUS)
 - [Matched performance validation](PERFORMANCE-VALIDATION)
 - [Tracked withdrawal integration](TRACKED-WITHDRAWAL)
