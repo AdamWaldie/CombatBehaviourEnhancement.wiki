@@ -3,10 +3,10 @@
 - [Home](Home)
 - [Overview](Overview)
 
-**Using WAIT**
+**Using CBE**
 
-- [WAIT Cortex operations](Smart-AI-Pass)
-- [WAIT skill and lethality tuning](Waldos-AI-Tweak)
+- [CBE Cortex operations](Smart-AI-Pass)
+- [CBE skill and lethality tuning](Waldos-AI-Tweak)
 - [Settings reference](SETTINGS-REFERENCE)
 
 **Architecture and operations**
@@ -20,7 +20,7 @@
 
 - [Delivery goal](DELIVERY-GOAL)
 - [Standalone conversion progress](IMPLEMENTATION-PROGRESS)
-- [WAIT API migration](API-MIGRATION)
+- [First-release CBE API](API-MIGRATION)
 - [CBA mod migration](CBA-MIGRATION)
 - [Standalone boundary](EXTRACTION-BOUNDARY)
 - [Product reference and recovery boundary](REFERENCE-BOUNDARY)
@@ -28,6 +28,8 @@
 **More guides**
 
 - [Audit error ledger](AUDIT-ERROR-LEDGER)
-- [Current delivery status](COMPLETION-STATUS)
+- [Combat Behaviour Enhancement (CBE)](CBE-MIGRATION)
+- [Historical completion and audit notes](COMPLETION-HISTORY)
+- [CBE completion status](COMPLETION-STATUS)
 - [Matched performance validation](PERFORMANCE-VALIDATION)
 - [Tracked withdrawal integration](TRACKED-WITHDRAWAL)
