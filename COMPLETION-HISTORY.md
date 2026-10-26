@@ -10,7 +10,7 @@ Status checked on 15 October 2026. The previous percentage table is withdrawn as
 
 All 65 registered feature families remain partial. Some narrow physical cases have succeeded, and others have failed or varied across repeated runs. No family has complete intent, authority, locality and performance acceptance. This does not mean that every existing behaviour is absent. No reliable overall completion percentage can currently be assigned.
 
-The latest sealed candidate and its offline check count are recorded in [the active implementation pull request](https://github.com/AdamWaldie/WaldosAITweaks/pull/14) and its candidate-specific build evidence. These are regression checks, not physical acceptance. Audits are held by user request. The ongoing source comparison distinguishes actual called mechanisms, missing methods, changed intent, retained failures and outcomes that remain unproven. File presence and accepted orders receive no physical completion credit.
+The latest sealed candidate and its offline check count are recorded in [the active implementation pull request](https://github.com/AdamWaldie/CombatBehaviourEnhancement/pull/14) and its candidate-specific build evidence. These are regression checks, not physical acceptance. Audits are held by user request. The ongoing source comparison distinguishes actual called mechanisms, missing methods, changed intent, retained failures and outcomes that remain unproven. File presence and accepted orders receive no physical completion credit.
 
 Recent offline changes cover native-task driving recovery guards, crew-seat locality, CQB observer visibility and casualty promotion, successful natural-clearance route continuation, generation-scoped watch cleanup, reported AA threat geometry, convoy predecessor hull safety, danger-cover authored-order ownership and full-corridor direct-fire protection. These changes have no fresh physical acceptance. A natural-clearance continuation case is prepared but unrun. The full driving-source semantic review and required controller handovers remain incomplete.
 
@@ -194,37 +194,37 @@ The startup `a3_characters_f` warning occurs in both native and CBE runs. Removi
 
 Resolve danger intake, response-depth and exact actor/stance cleanup. CBA disablement ends CBE's response but does not replace the loaded fsmDanger config; no CBE command/lease is a necessary disabled-state result, not proof of native danger equivalence. Matched baseline performance must continue using the addon-absent native candidate. Verify newer orders, players and specialist owners through real transitions. This is the behavioural prerequisite for infantry, building and coordination acceptance.
 
-Implementation: [engine danger FSM](https://github.com/AdamWaldie/WaldosAITweaks/blob/main/addons/danger/danger.fsm), [operation start](https://github.com/AdamWaldie/WaldosAITweaks/blob/main/addons/core/functions/operationStart.sqf), [operation restoration](https://github.com/AdamWaldie/WaldosAITweaks/blob/main/addons/core/functions/operationRestore.sqf).
+Implementation: [engine danger FSM](https://github.com/AdamWaldie/CombatBehaviourEnhancement/blob/main/addons/danger/danger.fsm), [operation start](https://github.com/AdamWaldie/CombatBehaviourEnhancement/blob/main/addons/core/functions/operationStart.sqf), [operation restoration](https://github.com/AdamWaldie/CombatBehaviourEnhancement/blob/main/addons/core/functions/operationRestore.sqf).
 
 ### B3: infantry and building continuity
 
 Prove movement, fire, casualty replacement and isolated recovery without pauses or returns to stale destinations. Then prove entry, connected room/floor progress, garrison and actual traversal across models and squad sizes.
 
-Implementation: [tactical operation FSM](https://github.com/AdamWaldie/WaldosAITweaks/blob/main/addons/main/fsm/tacticalDrill.fsm), [building operation FSM](https://github.com/AdamWaldie/WaldosAITweaks/blob/main/addons/main/fsm/buildingOperation.fsm), [building progression](https://github.com/AdamWaldie/WaldosAITweaks/blob/main/addons/infantry/functions/buildingOperationStep.sqf).
+Implementation: [tactical operation FSM](https://github.com/AdamWaldie/CombatBehaviourEnhancement/blob/main/addons/main/fsm/tacticalDrill.fsm), [building operation FSM](https://github.com/AdamWaldie/CombatBehaviourEnhancement/blob/main/addons/main/fsm/buildingOperation.fsm), [building progression](https://github.com/AdamWaldie/CombatBehaviourEnhancement/blob/main/addons/infantry/functions/buildingOperationStep.sqf).
 
 ### B4: coordination and combined arms
 
 Reliable local manoeuvre, building progression and platform support must compose through communication and finite roles. Verify separate lanes, support sectors, transitions and casualty response in balanced live battles.
 
-Implementation: [group tactics FSM](https://github.com/AdamWaldie/WaldosAITweaks/blob/main/addons/main/fsm/groupTactics.fsm), [support request FSM](https://github.com/AdamWaldie/WaldosAITweaks/blob/main/addons/main/fsm/supportRequest.fsm).
+Implementation: [group tactics FSM](https://github.com/AdamWaldie/CombatBehaviourEnhancement/blob/main/addons/main/fsm/groupTactics.fsm), [support request FSM](https://github.com/AdamWaldie/CombatBehaviourEnhancement/blob/main/addons/main/fsm/supportRequest.fsm).
 
 ### B5: vehicle and aircraft effectiveness
 
 Validate driving before convoy fleet behaviour; validate crew/passenger ownership and reverse withdrawal. Aircraft require supported weapons, workable release geometry, terrain clearance, real effects and defensible air-to-air behaviour.
 
-Implementation: [convoy FSM](https://github.com/AdamWaldie/WaldosAITweaks/blob/main/addons/main/fsm/convoyOperation.fsm), [reverse withdrawal](https://github.com/AdamWaldie/WaldosAITweaks/blob/main/addons/vehicles/functions/cortexVehicleReverseStep.sqf), [air attack FSM](https://github.com/AdamWaldie/WaldosAITweaks/blob/main/addons/main/fsm/airAttackOperation.fsm).
+Implementation: [convoy FSM](https://github.com/AdamWaldie/CombatBehaviourEnhancement/blob/main/addons/main/fsm/convoyOperation.fsm), [reverse withdrawal](https://github.com/AdamWaldie/CombatBehaviourEnhancement/blob/main/addons/vehicles/functions/cortexVehicleReverseStep.sqf), [air attack FSM](https://github.com/AdamWaldie/CombatBehaviourEnhancement/blob/main/addons/main/fsm/airAttackOperation.fsm).
 
 ### B6: multiplayer and specialist handover
 
 Native HC registration must work before native transfer/adoption can be credited. All categories need JIP, migration, disconnect, player/Zeus and specialist handover acceptance.
 
-Implementation: [native provider staging](https://github.com/AdamWaldie/WaldosAITweaks/blob/main/releaseVerificationAndDeployment/stage_headless_provider.py), [headless bridge](https://github.com/AdamWaldie/WaldosAITweaks/blob/main/addons/compatibility/functions/compatibilityHeadlessBridge.sqf), [specialist ownership](https://github.com/AdamWaldie/WaldosAITweaks/blob/main/addons/compatibility/functions/cortexExternalOwner.sqf).
+Implementation: [native provider staging](https://github.com/AdamWaldie/CombatBehaviourEnhancement/blob/main/releaseVerificationAndDeployment/stage_headless_provider.py), [headless bridge](https://github.com/AdamWaldie/CombatBehaviourEnhancement/blob/main/addons/compatibility/functions/compatibilityHeadlessBridge.sqf), [specialist ownership](https://github.com/AdamWaldie/CombatBehaviourEnhancement/blob/main/addons/compatibility/functions/cortexExternalOwner.sqf).
 
 ### B7: performance and release
 
 After the behaviour and cross-cutting ownership checks pass, run matched infantry, mixed and combat measurements with stable observers and queues. Complete optional policy packaging, then promote the exact tested signed candidate.
 
-Evidence contract: [performance validation](PERFORMANCE-VALIDATION), [all 65 feature families](https://github.com/AdamWaldie/WaldosAITweaks/blob/main/releaseVerificationAndDeployment/cortexQA/FEATURE_STATUS.md), [capability registry](CAPABILITY-REGISTRY).
+Evidence contract: [performance validation](PERFORMANCE-VALIDATION), [all 65 feature families](https://github.com/AdamWaldie/CombatBehaviourEnhancement/blob/main/releaseVerificationAndDeployment/cortexQA/FEATURE_STATUS.md), [capability registry](CAPABILITY-REGISTRY).
 
 ## Historical physical evidence through 2026-10-11
 

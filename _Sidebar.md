@@ -28,6 +28,7 @@
 **More guides**
 
 - [Audit error ledger](AUDIT-ERROR-LEDGER)
+- [CBE build-out progress](BUILDOUT-PROGRESS)
 - [Combat Behaviour Enhancement (CBE)](CBE-MIGRATION)
 - [Historical completion and audit notes](COMPLETION-HISTORY)
 - [CBE completion status](COMPLETION-STATUS)

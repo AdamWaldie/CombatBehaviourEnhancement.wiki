@@ -51,5 +51,5 @@ evidence and outstanding retests.
 
 ## Contributing
 
-Read the [contribution and documentation requirements](https://github.com/AdamWaldie/WaldosAITweaks/blob/main/CONTRIBUTING.md). This wiki is
+Read the [contribution and documentation requirements](https://github.com/AdamWaldie/CombatBehaviourEnhancement/blob/main/CONTRIBUTING.md). This wiki is
 generated from the repository's `docs/` folder, so change the documentation there.
