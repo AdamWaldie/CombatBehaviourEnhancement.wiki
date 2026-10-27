@@ -90,6 +90,7 @@ columns, their spacing, driving assistance and halt/unload rules. Convoy driving
 not enable a standalone general driving controller. See the [settings reference](SETTINGS-REFERENCE).
 
 Current implementation, physical acceptance and progression blockers are recorded in [the completion status](COMPLETION-STATUS).
+Reference evaluation and selected AI functionality are mapped in [the source review map](https://github.com/AdamWaldie/CombatBehaviourEnhancement/blob/main/reference/sourceReviews/SOURCE-REVIEW-MAP.md).
 
 ## Optional engine policy
 
